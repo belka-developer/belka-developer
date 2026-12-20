@@ -1,6 +1,7 @@
 ## Hi there 👋
 
-https://media1.tenor.com/m/ZkUVtreetnAAAAAd/arch-linux-user-femboy.gif
+<img width="407" height="498" alt="arch-linux-user-femboy" src="https://github.com/user-attachments/assets/026c6aa4-5e9c-4774-a245-5dc0bed97e7c" />
+
 
 <!--
 **belka-developer/belka-developer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
